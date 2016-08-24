@@ -13,7 +13,7 @@ _Responsibilities_
 ### JsonApiService
 
 _Responsibilities_
-- [ ] Determines whether or not the current route is 
+- [x] Determines whether or not the current route should be handled by the service
 - [x] Handles the current route by calling the appropriate controller method
 - [ ] Uses a serializer to convert the entity returned by the controller to a JsonApiDocument
 - [ ] Writes the response out and returns success to the Middleware
