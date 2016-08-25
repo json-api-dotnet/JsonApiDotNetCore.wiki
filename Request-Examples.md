@@ -70,3 +70,41 @@ Response:
   }
 }
 ```
+
+### GET People/1/TodoItems
+
+Request:
+
+```
+curl -X GET 
+  -H "Content-Type: application/vnd.api+json" 
+  "http://localhost:5000/api/v1/people/1/todoItems"
+```
+
+Response:
+
+```
+{
+  "links": {
+    "self": "http://localhost:5000/api/v1/people/1/todoItems"
+  },
+  "data": [
+    {
+      "type": "todoItems",
+      "id": "2",
+      "attributes": {
+        "name": "Something To Do"
+      },
+      "relationships": {
+        "owner": {
+          "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
+          "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+        }
+      },
+      "links": {
+        "self": "http://localhost:5000/api/v1/todoItems/2"
+      }
+    }
+  ]
+}
+```
