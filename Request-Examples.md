@@ -71,7 +71,7 @@ Response:
 }
 ```
 
-### GET People/1/TodoItems
+### GET People/{id}/TodoItems
 
 Request:
 
