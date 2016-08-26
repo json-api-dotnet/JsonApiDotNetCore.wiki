@@ -10,7 +10,7 @@ curl -X GET
   "http://localhost:5000/api/v1/todoItems/"
 ```
 
-Response:
+200 Response:
 
 ```
 {
@@ -47,7 +47,7 @@ curl -X GET
   "http://localhost:5000/api/v1/people/1"
 ```
 
-Response:
+200 Response:
 
 ```
 {
@@ -83,7 +83,7 @@ curl -X GET
   "http://localhost:5000/api/v1/people/1/todoItems"
 ```
 
-Response:
+200 Response:
 
 ```
 {
@@ -131,7 +131,7 @@ curl
   "http://localhost:5000/api/v1/people"
 ```
 
-Response:
+201 Response:
 
 ```
 {
@@ -184,7 +184,7 @@ curl
   "http://localhost:5000/api/v1/todoItems"
 ```
 
-Response:
+201 Response:
 
 ```
 {
@@ -220,3 +220,5 @@ curl
   -H "Content-Type: application/vnd.api+json"
   "http://localhost:5000/api/v1/todoItems/2"
 ```
+
+200 Response
