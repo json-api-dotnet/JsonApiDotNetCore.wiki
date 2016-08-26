@@ -108,3 +108,50 @@ Response:
   ]
 }
 ```
+
+### POST People
+
+
+Request:
+
+```
+curl 
+  -X POST 
+  -H "Content-Type: application/vnd.api+json" 
+  -d '{
+  "data": 
+    {
+      "type": "people",
+      "attributes": {
+        "name": "Commander Obvious"
+      }
+    }
+  }' 
+  "http://localhost:5000/api/v1/people"
+```
+
+Response:
+
+```
+{
+  "links": {
+    "self": "http://localhost:5000/api/v1/people"
+  },
+  "data": {
+    "type": "people",
+    "id": "4",
+    "attributes": {
+      "name": "Commander Obvious"
+    },
+    "relationships": {
+      "todoItems": {
+        "self": "http://localhost:5000/api/v1/people/4/relationships/todoItems",
+        "related": "http://localhost:5000/api/v1/people/4/todoItems"
+      }
+    },
+    "links": {
+      "self": "http://localhost:5000/api/v1/people/4"
+    }
+  }
+}
+```
