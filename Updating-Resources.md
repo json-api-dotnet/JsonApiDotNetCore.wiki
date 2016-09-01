@@ -1,3 +1,5 @@
+### PATCH People/{id}
+
 ```
 curl 
   -X PATCH 
