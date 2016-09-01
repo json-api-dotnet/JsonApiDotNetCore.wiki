@@ -1,5 +1,3 @@
-The following are requests that can be made against the included sample application.
-
 ### GET TodoItems
 
 Request:
