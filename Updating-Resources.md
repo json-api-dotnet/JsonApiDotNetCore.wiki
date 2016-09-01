@@ -16,7 +16,7 @@ curl
   "http://localhost:5000/api/v1/people/1"
 ```
 
-Response:
+200 Response:
 ```
 {
   "links": {
