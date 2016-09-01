@@ -19,7 +19,7 @@ Example Response:
       "type": "people",
       "id": "1",
       "attributes": {
-        "name": "Captain Obvious_1"
+        "name": "Captain Obvious"
       },
       "relationships": {
         "todoItems": {
