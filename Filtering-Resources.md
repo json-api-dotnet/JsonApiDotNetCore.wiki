@@ -23,8 +23,10 @@ Example Response:
       },
       "relationships": {
         "todoItems": {
-          "self": "http://localhost:5000/api/v1/people/1/relationships/todoItems",
-          "related": "http://localhost:5000/api/v1/people/1/todoItems"
+          "links": {
+            "self": "http://localhost:5000/api/v1/people/1/relationships/todoItems",
+            "related": "http://localhost:5000/api/v1/people/1/todoItems"
+          }
         }
       },
       "links": {
