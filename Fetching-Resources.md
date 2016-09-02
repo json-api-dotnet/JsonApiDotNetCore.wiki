@@ -24,8 +24,10 @@ curl -X GET
       },
       "relationships": {
         "owner": {
-          "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
-          "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+          "links": {
+            "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
+            "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+          }
         }
       },
       "links": {
@@ -60,8 +62,10 @@ curl -X GET
     },
     "relationships": {
       "todoItems": {
-        "self": "http://localhost:5000/api/v1/people/1/relationships/todoItems",
-        "related": "http://localhost:5000/api/v1/people/1/todoItems"
+        "links": {
+          "self": "http://localhost:5000/api/v1/people/1/relationships/todoItems",
+          "related": "http://localhost:5000/api/v1/people/1/todoItems"
+        }
       }
     },
     "links": {
@@ -97,8 +101,10 @@ curl -X GET
       },
       "relationships": {
         "owner": {
-          "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
-          "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+          "links": {
+            "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
+            "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+          }
         }
       },
       "links": {
