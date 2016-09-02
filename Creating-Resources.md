@@ -33,8 +33,10 @@ curl
     },
     "relationships": {
       "todoItems": {
-        "self": "http://localhost:5000/api/v1/people/4/relationships/todoItems",
-        "related": "http://localhost:5000/api/v1/people/4/todoItems"
+        "links": {
+          "self": "http://localhost:5000/api/v1/people/4/relationships/todoItems",
+          "related": "http://localhost:5000/api/v1/people/4/todoItems"
+        }
       }
     },
     "links": {
@@ -86,8 +88,10 @@ curl
     },
     "relationships": {
       "owner": {
-        "self": "http://localhost:5000/api/v1/todoItems/6/relationships/owner",
-        "related": "http://localhost:5000/api/v1/todoItems/6/owner"
+        "links": {
+          "self": "http://localhost:5000/api/v1/todoItems/6/relationships/owner",
+          "related": "http://localhost:5000/api/v1/todoItems/6/owner"
+        }
       }
     },
     "links": {
