@@ -1,1 +1,1 @@
-Welcome to the json-api-dotnet-core wiki!
+Please note that the payload structure is in flux right now, but we are moving to be in line with the expectations of Ember Data. Certain conventions used by Ember are not included in the JSONAPI spec. However, we are choosing to follow Ember's conventions and will need a few days to get up to speed.
