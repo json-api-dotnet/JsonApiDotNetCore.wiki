@@ -5,7 +5,7 @@ Request:
 ```
 curl -X GET 
   -H "Content-Type: application/vnd.api+json" 
-  "http://localhost:5000/api/v1/todoItems/"
+  "http://localhost:5000/api/v1/todo-items/"
 ```
 
 200 Response:
@@ -13,11 +13,11 @@ curl -X GET
 ```
 {
   "links": {
-    "self": "http://localhost:5000/api/v1/todoItems/"
+    "self": "http://localhost:5000/api/v1/todo-items/"
   },
   "data": [
     {
-      "type": "todoItems",
+      "type": "todo-items",
       "id": "2",
       "attributes": {
         "name": "Something To Do"
@@ -25,13 +25,13 @@ curl -X GET
       "relationships": {
         "owner": {
           "links": {
-            "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
-            "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+            "self": "http://localhost:5000/api/v1/todo-items/2/relationships/owner",
+            "related": "http://localhost:5000/api/v1/todo-items/2/owner"
           }
         }
       },
       "links": {
-        "self": "http://localhost:5000/api/v1/todoItems/2"
+        "self": "http://localhost:5000/api/v1/todo-items/2"
       }
     }
   ]
@@ -61,10 +61,10 @@ curl -X GET
       "name": "Captain Obvious"
     },
     "relationships": {
-      "todoItems": {
+      "todo-items": {
         "links": {
-          "self": "http://localhost:5000/api/v1/people/1/relationships/todoItems",
-          "related": "http://localhost:5000/api/v1/people/1/todoItems"
+          "self": "http://localhost:5000/api/v1/people/1/relationships/todo-items",
+          "related": "http://localhost:5000/api/v1/people/1/todo-items"
         }
       }
     },
@@ -75,14 +75,14 @@ curl -X GET
 }
 ```
 
-### GET People/{id}/TodoItems
+### GET People/{id}/todo-items
 
 Request:
 
 ```
 curl -X GET 
   -H "Content-Type: application/vnd.api+json" 
-  "http://localhost:5000/api/v1/people/1/todoItems"
+  "http://localhost:5000/api/v1/people/1/todo-items"
 ```
 
 200 Response:
@@ -90,7 +90,7 @@ curl -X GET
 ```
 {
   "links": {
-    "self": "http://localhost:5000/api/v1/people/1/todoItems"
+    "self": "http://localhost:5000/api/v1/people/1/todo-items"
   },
   "data": [
     {
@@ -102,13 +102,13 @@ curl -X GET
       "relationships": {
         "owner": {
           "links": {
-            "self": "http://localhost:5000/api/v1/todoItems/2/relationships/owner",
-            "related": "http://localhost:5000/api/v1/todoItems/2/owner"
+            "self": "http://localhost:5000/api/v1/todo-items/2/relationships/owner",
+            "related": "http://localhost:5000/api/v1/todo-items/2/owner"
           }
         }
       },
       "links": {
-        "self": "http://localhost:5000/api/v1/todoItems/2"
+        "self": "http://localhost:5000/api/v1/todo-items/2"
       }
     }
   ]
