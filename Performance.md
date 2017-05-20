@@ -1,9 +1,13 @@
-Tests were run against a SQL database (Azure West Basic (5 DTUs)) and the in memory EF provider. All times are in milliseconds. Results have been averaged across 5 runs.
+Tests were run against a SQL database (Azure West Basic (5 DTUs)) and the in memory EF provider. 
+All times are in milliseconds. 
+Results have been averaged across 5 runs.
 
 ```http
 GET /api/items HTTP/1.1
 Accept: application/vnd.api+json
 ```
+
+### HTTP Request Times (ms)
 
 | ITEMS | SQL Server        | In-Memory        |
 |-------|-------------------|------------------|
