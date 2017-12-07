@@ -18,4 +18,4 @@ Accept: application/vnd.api+json
 | 15000 | 8604              | 1862             |
 | 20000 | 11411             | 2542             |
 
-Eventually, I plan on setting up a repository, expanding the tests to include other performance checks and run them automatically per release.
+Future performance evaluations will be performed using [BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet). See [#196](https://github.com/json-api-dotnet/JsonApiDotNetCore/pull/196) for details.
