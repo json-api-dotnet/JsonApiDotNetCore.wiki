@@ -8,3 +8,7 @@ The goal for future versioning is to follow ASP.Net Core's major version. This s
 | 2.2.0           | 2.0.*              | ✓                  |     |
 | 3.0.*           | 3.0.*              | ✓                  |     |
 | 3.1.*           | 3.1.*              | ✓                  |     |
+
+## Breaking changes
+ - [2.1 → 2.2](https://github.com/json-api-dotnet/JsonApiDotNetCore/issues/216)
+ - [2.x → 3.0](https://github.com/json-api-dotnet/JsonApiDotNetCore/issues/198)
