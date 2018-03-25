@@ -3,8 +3,8 @@ The goal for future versioning is to follow ASP.Net Core's major version. This s
 | JADNC Version   | AspNetCore Version | Operations Support | LTS |
 |-----------------|--------------------|--------------------|-----|
 | 2.1.10 (current)| 1.1.*              | -                  |     |
-| 2.1.next        | 1.1.*              | ✓                  | ?   |
-| 2.2.0-beta      | 2.0.*              | -                  |     |
+| 2.2.0           | 2.0.*              | beta               |     |
+| 2.2.1           | 2.0.*              | ✓                  |     |
 | 2.2.0           | 2.0.*              | ✓                  |     |
 | 3.0.*           | 3.0.*              | ✓                  |     |
 | 3.1.*           | 3.1.*              | ✓                  |     |
