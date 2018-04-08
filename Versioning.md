@@ -4,10 +4,9 @@ The goal for future versioning is to follow ASP.Net Core's major version. This s
 |-----------------|--------------------|--------------------|-----|
 | 2.1.10 (current)| 1.1.*              | -                  |     |
 | 2.2.0           | 2.0.*              | beta               |     |
-| 2.2.1           | 2.0.*              | ✓                  | TBD |
-| 2.2.0           | 2.0.*              | ✓                  |     |
+| 2.2.*           | 2.0.*              | beta               |     |
+| 2.3.0           | 2.0.*              | ✓                  |     |
 | 3.0.*           | 3.0.*              | ✓                  |     |
-| 3.1.*           | 3.1.*              | ✓                  |     |
 
 ## Breaking changes
  - [2.1 → 2.2](https://github.com/json-api-dotnet/JsonApiDotNetCore/issues/216)
