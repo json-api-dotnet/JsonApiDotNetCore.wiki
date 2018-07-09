@@ -2,9 +2,11 @@
 
 ## Visual Studio Code
 
+### Option 1: Symbol Debugging
+
 In your `launch.json` file, you should add the following to your debug target:
 
-### 1. Add Symbol Server Paths
+#### 1. Add Symbol Server Paths
 
 `"symbolOptions.searchPaths": [ ... ]`
 
@@ -15,7 +17,7 @@ JADNC symbols are published to SymbolSource using Appveyor. We also push pre-rel
 - NuGet: https://nuget.smbsrc.net/
 - MyGet Pre-Releases: https://www.myget.org/F/research-institute/symbols/
 
-### 2. Disable JustMyCode
+#### 2. Disable JustMyCode
 
 `"justMyCode": false`
 
@@ -38,3 +40,12 @@ An example for an attach target might look like:
   "justMyCode": false
 }
 ```
+
+### Option 2: Cloning the Repo and Attaching
+
+**Can this be done without using `ProjectReference`?**
+
+1. Clone the repo
+2. Run your app
+3. Attach the debugger from your JsonApiDotNetCore app
+
